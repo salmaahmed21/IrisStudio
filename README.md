@@ -6,6 +6,8 @@ IrisStudio is a small end‑to‑end machine learning project that combines:
 - A **modern React UI** that lets you explore the model interactively via sliders
 - A **polished UX** with dark/light themes, session history, and Iris species illustrations
 
+Video Demo: https://drive.google.com/drive/folders/1xrcpYzKbJzQxtYa_iz1rrCW8-Xilx1Cr
+
 ---
 
 ## 1. Project Overview

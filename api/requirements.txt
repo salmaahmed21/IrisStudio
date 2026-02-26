@@ -1,0 +1,7 @@
+flask
+flask-cors
+pickleshare
+numpy>=1.23
+pandas
+scipy
+scikit-learn
